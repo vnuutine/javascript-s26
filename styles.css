@@ -120,7 +120,7 @@ main {
 
 .section-info {
     color: var(--muted);
-    max-width: 65ch;
+    max-width: 80ch;
 }
 
 /* ---------------- */
