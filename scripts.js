@@ -61,7 +61,7 @@ const exerciseSets = [
       { task: 3, path: "harjoitukset-4/teht3/h4t3.html", points: 4, max: 4 },
       { task: 4, path: "harjoitukset-4/teht4/h4t4.html", points: 6, max: 6 },
       { task: 5, path: "harjoitukset-4/teht5/h4t5.html", points: 6, max: 6 },
-      { task: 6, path: null, points: 0, max: 4 },
+      { task: 6, path: "harjoitukset-4/teht6/h4t6.html", points: 4, max: 4 },
       { task: 7, path: null, points: 0, max: 6 },
     ],
   },
